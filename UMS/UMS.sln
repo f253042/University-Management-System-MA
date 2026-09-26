@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37614.0 d17.14
+VisualStudioVersion = 17.14.37614.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UMS", "UMS\UMS.vcxproj", "{54580CC9-EBC9-4E16-9092-575B33103238}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UMS.Tests", "UMS.Tests\UMS.Tests.vcxproj", "{09077A41-95EF-4365-945F-E275B8DF0AD0}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,14 @@ Global
 		{54580CC9-EBC9-4E16-9092-575B33103238}.Release|x64.Build.0 = Release|x64
 		{54580CC9-EBC9-4E16-9092-575B33103238}.Release|x86.ActiveCfg = Release|Win32
 		{54580CC9-EBC9-4E16-9092-575B33103238}.Release|x86.Build.0 = Release|Win32
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Debug|x64.ActiveCfg = Debug|x64
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Debug|x64.Build.0 = Debug|x64
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Debug|x86.ActiveCfg = Debug|Win32
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Debug|x86.Build.0 = Debug|Win32
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Release|x64.ActiveCfg = Release|x64
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Release|x64.Build.0 = Release|x64
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Release|x86.ActiveCfg = Release|Win32
+		{09077A41-95EF-4365-945F-E275B8DF0AD0}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
